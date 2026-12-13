@@ -10,7 +10,7 @@ An automated end-to-end UI testing framework built with **Selenium WebDriver (Ja
 - **Single-Session Sequential Walkthrough:** Executes end-to-end UI verification across all 8 sections (`Home`, `About`, `Expertise`, `Experience`, `Projects`, `Education`, `Certifications`, and `Contact`) in a single continuous browser session.
 - **Zero Driver Management Overhead:** Powered by Selenium Manager for automatic ChromeDriver resolution.
 
----
+------
 
 ## Tech Stack
 | Component | Technology |
