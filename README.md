@@ -14,7 +14,7 @@ An automated end-to-end UI testing framework built with **Selenium WebDriver (Ja
 
 ## Tech Stack
 | Component | Technology |
-| :--- | :--- |
+| :--- | :--- |  
 | **Language** | Java 17 |
 | **Automation Engine** | Selenium WebDriver 4.39.0 |
 | **Design Pattern** | Page Object Model (POM) + Page Factory |
